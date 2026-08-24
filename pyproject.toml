@@ -1,0 +1,22 @@
+[project]
+name = "prompt-engg"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mohan Yadav", email = "yadavmohanhere@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "groq>=1.6.0",
+    "pydantic>=2.13.4",
+    "pylance>=10.0.0",
+]
+
+[project.scripts]
+prompt-engg = "prompt_engg:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
